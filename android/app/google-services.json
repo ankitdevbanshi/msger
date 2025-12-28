@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "249314203749",
+    "firebase_url": "https://flutterbackend-e5e88-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "flutterbackend-e5e88",
+    "storage_bucket": "flutterbackend-e5e88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249314203749:android:d24df3cd68af4bd4c80e8c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8oy1-1ilGnkLfpvywJwfTV1QhNX_4cyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
